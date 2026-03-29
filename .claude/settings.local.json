@@ -4,7 +4,28 @@
       "Bash(npx create-next-app@latest . --typescript --tailwind --eslint --app --src-dir --import-alias \"@/*\" --use-npm --no-turbopack 2)",
       "Bash(1:*)",
       "Bash(npx create-next-app@latest . --typescript --tailwind --eslint --app --src-dir --import-alias \"@/*\" --use-npm --no-turbopack)",
-      "Bash(yes \"no\")"
+      "Bash(yes \"no\")",
+      "Bash(npm install:*)",
+      "Bash(timeout 10 npm run dev)",
+      "Bash(npx next:*)",
+      "mcp__Claude_Preview__preview_start",
+      "Bash(pkill -f 'next dev')",
+      "Bash(curl -s -L https://buildbetterfit.wixsite.com/build-better-fitness)",
+      "Bash(curl -s -L https://buildbetterfit.wixsite.com/build-better-fitness/coaching)",
+      "Bash(curl -s -L https://buildbetterfit.wixsite.com/build-better-fitness/about)",
+      "Bash(curl -s -L https://buildbetterfit.wixsite.com/build-better-fitness/contact)",
+      "Bash(curl -s -L https://buildbetterfit.wixsite.com/build-better-fitness/plans)",
+      "WebFetch(domain:buildbetterfit.wixsite.com)",
+      "Bash(sips --getProperty pixelWidth --getProperty pixelHeight /Users/jonwoodcock/Desktop/build-better-fitness/public/images/*.avif)",
+      "Bash(curl -s -L -o /tmp/macro_about.html -w \"%{http_code}\" \"https://www.macrohabits.com/about\")",
+      "Bash(curl -s -L -o /tmp/macro_contact.html -w \"%{http_code}\" \"https://www.macrohabits.com/contact\")",
+      "Bash(curl -s -L -o /tmp/macro_plans.html -w \"%{http_code}\" \"https://www.macrohabits.com/plans\")",
+      "Bash(curl -s -L -o /tmp/macro_coaching.html -w \"%{http_code}\" \"https://www.macrohabits.com/1-1-coaching\")",
+      "Bash(curl -s -L -o /tmp/macro_plans.html -w \"%{http_code}\" \"https://www.macrohabits.com/independent-plans\")",
+      "Bash(curl -s -L -o /tmp/macro_about.html -w \"%{http_code}\" \"https://www.macrohabits.com/about-me\")",
+      "Bash(curl -s -L -o /tmp/macro_training.html -w \"%{http_code}\" \"https://www.macrohabits.com/training\")",
+      "Bash(curl -s -L -o /tmp/macro_podcast.html -w \"%{http_code}\" \"https://www.macrohabits.com/podcast\")",
+      "Bash(curl -s -L -o /tmp/macro_ebooks.html -w \"%{http_code}\" \"https://www.macrohabits.com/ebooks\")"
     ]
   }
 }
