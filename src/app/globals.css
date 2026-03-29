@@ -103,6 +103,8 @@ body {
   .r-watermark { display:none !important; }
   /* Client result photos */
   .r-result-photo { min-height:380px !important; }
+  /* Origin story photo */
+  .r-story-photo { min-height:420px !important; }
   /* Sticky mobile CTA */
   .mobile-sticky-cta { display:block; }
   /* Add bottom padding so sticky CTA doesn't cover content */

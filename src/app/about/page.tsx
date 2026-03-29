@@ -29,7 +29,7 @@ function PhotoCard({ coach }: { coach: typeof coaches[number] }) {
         overflow:"hidden" }}>
         <Image src={coachPhotos[coach.name]} alt={`${coach.name} — ${coach.title}`} fill
           style={{ objectFit:"cover", objectPosition:"top" }}
-          sizes="(max-width:768px) 100vw, 40vw" />
+          sizes="(max-width:768px) 100vw, 40vw" unoptimized />
       </div>
       <div style={{ marginTop:16 }}>
         <div style={{ fontFamily:"'DM Serif Display',serif",
@@ -116,11 +116,11 @@ export default function AboutPage() {
               On January 1, 2024, we made it official. Build Better Fitness was born — rooted in education, real accountability, and sustainable results. Watching our clients transform physically, mentally, and emotionally has been the most rewarding thing we&apos;ve ever done.
             </p>
           </div>
-          <div style={{ position:"relative", minHeight:500 }}>
+          <div className="r-story-photo" style={{ position:"relative", minHeight:600, aspectRatio:"2/3" }}>
             <Image src="/images/f34462_96dd8c1dd500494fb3c1f0cd2f08bbf4~mv2.avif"
               alt="Amber and Rachel standing together in the gym"
-              fill style={{ objectFit:"cover", objectPosition:"top" }}
-              sizes="(max-width:768px) 100vw, 50vw" />
+              fill style={{ objectFit:"cover", objectPosition:"center" }}
+              sizes="(max-width:768px) 100vw, 600px" unoptimized />
           </div>
         </div>
         <p style={{ fontFamily:"'DM Serif Display',serif", fontStyle:"italic",
