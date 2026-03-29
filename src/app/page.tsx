@@ -92,7 +92,7 @@ export default function Home() {
           <div className="au r-stats" style={{ display:"flex", gap:52, marginTop:72,
             paddingTop:36, borderTop:`1px solid ${C.border}`,
             animationDelay:".65s", opacity:0 }}>
-            {[["50+","Clients Coached"],["12wk","Program Length"],
+            {[["200+","Clients Coached"],["12wk","Program Length"],
               ["100%","Personalized"]].map(([n,l]) => (
               <div key={l}>
                 <div style={{ fontFamily:"'DM Serif Display',serif",
@@ -166,7 +166,7 @@ export default function Home() {
                   textDecoration:"none", color:"inherit" }}>
                 <div style={{ position:"absolute", top:-40, right:-40,
                   width:140, height:140, borderRadius:"50%",
-                  background: i===1 ? "rgba(250,247,240,.1)" : "rgba(232,97,42,.05)" }}/>
+                  background: i===1 ? "rgba(250,247,240,.1)" : "rgba(232,120,74,.05)" }}/>
                 <div className="label" style={{ marginBottom:18,
                   color: i===1 ? "rgba(250,247,240,.7)" : C.orange }}>
                   {s.tag} — More Info
@@ -358,7 +358,7 @@ export default function Home() {
                   flexDirection:"column", justifyContent:"center",
                   order: i % 2 === 0 ? 1 : 0 }}>
                   <div style={{ fontSize:52, lineHeight:1, marginBottom:16,
-                    fontFamily:"Georgia,serif", color:"rgba(232,97,42,.2)" }}>
+                    fontFamily:"Georgia,serif", color:"rgba(232,120,74,.2)" }}>
                     &ldquo;
                   </div>
                   <p style={{ fontSize:15, lineHeight:1.85, marginBottom:32,

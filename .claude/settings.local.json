@@ -25,7 +25,12 @@
       "Bash(curl -s -L -o /tmp/macro_about.html -w \"%{http_code}\" \"https://www.macrohabits.com/about-me\")",
       "Bash(curl -s -L -o /tmp/macro_training.html -w \"%{http_code}\" \"https://www.macrohabits.com/training\")",
       "Bash(curl -s -L -o /tmp/macro_podcast.html -w \"%{http_code}\" \"https://www.macrohabits.com/podcast\")",
-      "Bash(curl -s -L -o /tmp/macro_ebooks.html -w \"%{http_code}\" \"https://www.macrohabits.com/ebooks\")"
+      "Bash(curl -s -L -o /tmp/macro_ebooks.html -w \"%{http_code}\" \"https://www.macrohabits.com/ebooks\")",
+      "Bash(for file:*)",
+      "Bash(do echo:*)",
+      "Bash(sips -g pixelWidth -g pixelHeight \"$file\")",
+      "Bash(done)",
+      "Bash(npm run:*)"
     ]
   }
 }

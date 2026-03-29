@@ -6,11 +6,11 @@ import { C } from "@/lib/constants";
 import Ticker from "@/components/Ticker";
 
 const coaches = [
-  { name:"Amber", title:"Co-Founder & Head Coach",
+  { name:"Amber", title:"Co-Founder & Coach",
     focus:"Macro-based nutrition · Strength training · Body recomposition",
     bio:"Amber's passion for fitness began as a college soccer player, where she learned firsthand how nutrition fuels performance. After years navigating her own health journey and discovering the power of macro tracking, she built Build Better Fitness to share that same freedom with others. Her philosophy: no restriction, no perfection — just consistency and progress.",
     certs:["NASM-CPT","Precision Nutrition L1"], stat:"30+", statLabel:"Clients" },
-  { name:"Rachel", title:"Co-Founder & Nutrition Coach",
+  { name:"Rachel", title:"Co-Founder & Coach",
     focus:"Habit building · Flexible dieting · Sustainable weight loss",
     bio:"Rachel believes the best nutrition plan is one you can maintain for life. With a background in nutrition science and a passion for making healthy eating approachable, she brings a balanced, real-world perspective to every client. She specializes in helping people build lasting habits without giving up the foods they love.",
     certs:["Precision Nutrition L1","Certified Health Coach"], stat:"25+", statLabel:"Clients" },
@@ -61,7 +61,7 @@ function BioCard({ coach }: { coach: typeof coaches[number] }) {
         <div style={{ display:"flex", gap:10, flexWrap:"wrap" }}>
           {coach.certs.map(c => (
             <span key={c} style={{ fontSize:11, padding:"6px 14px",
-              border:"1px solid rgba(232,97,42,.3)",
+              border:"1px solid rgba(232,120,74,.3)",
               color:C.dim }}>{c}</span>
           ))}
         </div>
@@ -92,6 +92,42 @@ export default function AboutPage() {
       </section>
 
       <Ticker />
+
+      {/* ── ORIGIN STORY ── */}
+      <section className="r-section" style={{ padding:"96px 56px", background:C.bgAlt }}>
+        <div className="r-coach-grid" style={{ maxWidth:1200, margin:"0 auto",
+          display:"grid", gridTemplateColumns:"1fr 1fr", gap:64, alignItems:"center" }}>
+          <div>
+            <div className="label">Our Story</div>
+            <div className="rule" />
+            <h2 style={{ fontFamily:"'DM Serif Display',serif",
+              fontSize:"clamp(36px,5vw,60px)", fontWeight:400,
+              lineHeight:.92, marginBottom:32, color:C.dark }}>
+              Best Friends. Business Partners.{" "}
+              <em style={{ fontStyle:"italic", color:C.orange }}>Your Coaches.</em>
+            </h2>
+            <p style={{ fontSize:15, lineHeight:1.9, color:C.dim, fontWeight:400, marginBottom:20 }}>
+              We&apos;re Amber and Rachel — best friends and the co-founders of Build Better Fitness. We met in 2020 through mutual friends and bonded instantly over a shared love of health, fitness, and big goals.
+            </p>
+            <p style={{ fontSize:15, lineHeight:1.9, color:C.dim, fontWeight:400, marginBottom:20 }}>
+              Life took us to different states — Amber to California, Rachel to Colorado — but distance never slowed us down. We kept flying out to see each other, coaching clients, refining our styles, and building toward something bigger.
+            </p>
+            <p style={{ fontSize:15, lineHeight:1.9, color:C.dim, fontWeight:400 }}>
+              On January 1, 2024, we made it official. Build Better Fitness was born — rooted in education, real accountability, and sustainable results. Watching our clients transform physically, mentally, and emotionally has been the most rewarding thing we&apos;ve ever done.
+            </p>
+          </div>
+          <div style={{ position:"relative", minHeight:500 }}>
+            <Image src="/images/f34462_96dd8c1dd500494fb3c1f0cd2f08bbf4~mv2.avif"
+              alt="Amber and Rachel standing together in the gym"
+              fill style={{ objectFit:"cover", objectPosition:"top" }}
+              sizes="(max-width:768px) 100vw, 50vw" />
+          </div>
+        </div>
+        <p style={{ fontFamily:"'DM Serif Display',serif", fontStyle:"italic",
+          fontSize:20, color:C.dark, textAlign:"center", marginTop:56 }}>
+          And we&apos;re just getting started.
+        </p>
+      </section>
 
       <section className="r-section" style={{ padding:"100px 56px", background:C.bg }}>
         <div style={{ maxWidth:1200, margin:"0 auto" }}>

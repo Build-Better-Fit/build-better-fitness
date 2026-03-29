@@ -106,9 +106,9 @@ export default function ContactPage() {
               <div style={{ fontSize:9, letterSpacing:".22em",
                 textTransform:"uppercase", color:C.orange,
                 marginBottom:8 }}>Email</div>
-              <a href="mailto:hello@buildbetterfit.com"
+              <a href="mailto:buildbetterfit@gmail.com"
                 style={{ fontSize:15, fontWeight:400, color:C.dark,
-                  textDecoration:"none" }}>hello@buildbetterfit.com</a>
+                  textDecoration:"none" }}>buildbetterfit@gmail.com</a>
             </div>
             <div style={{ borderBottom:`1px solid ${C.border}`, padding:"22px 0" }}>
               <div style={{ fontSize:9, letterSpacing:".22em",
